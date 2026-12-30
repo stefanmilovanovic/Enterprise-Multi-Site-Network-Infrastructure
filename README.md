@@ -1,3 +1,3 @@
 # Enterprise Multi-Site Network Infrastructure
 
-![Network Topology](images/Enterprise Multi-Site Network Infrastructure.png)
+![Network Topology](images/emsni.png)
